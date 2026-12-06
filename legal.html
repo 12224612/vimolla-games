@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>VIMOLLA Games - Legal Information</title>
+
+    <style>
+
+        :root {
+            --bg: #1c171d;
+            --surface: #38252d;
+            --white: #f5ede4;
+            --muted: #d6bfc5;
+            --accent: #f1cf92;
+            --secondary: #d57b8a;
+            --copper: #cf8250;
+            --line: rgba(241, 207, 146, .20);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 110px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--white);
+            font-family: Arial, sans-serif;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: min(1100px, 88%);
+            margin: auto;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: var(--surface);
+            border-bottom: 1px solid var(--line);
+        }
+
+        nav {
+            min-height: 82px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 5px;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .nav-link {
+            color: var(--white);
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 2px;
+            padding: 12px 0;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .skip-link {
+            position: fixed;
+            top: -100px;
+            left: 15px;
+            z-index: 999;
+            background: var(--accent);
+            color: var(--bg);
+            padding: 15px 25px;
+        }
+
+        .skip-link:focus {
+            top: 10px;
+        }
+
+        .legal-hero {
+            padding: 100px 0;
+            background: linear-gradient(
+                    rgba(28, 23, 29, .82),
+                    rgba(28, 23, 29, .92)
+            ),
+            url("images/firefairies2.png") center / cover;
+
+            border-bottom: 1px solid var(--line);
+        }
+
+        .eyebrow {
+            color: var(--secondary);
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(32px, 7vw, 82px);
+            line-height: 1.2;
+            color: var(--accent);
+            text-transform: uppercase;
+        }
+
+        .hero-description {
+            margin-top: 20px;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .legal-navigation {
+            background: var(--surface);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .legal-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px 35px;
+            padding: 15px 0;
+        }
+
+        .legal-links a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .legal-content {
+            max-width: 900px;
+            padding: 70px 0;
+        }
+
+        .legal-content section {
+            margin-bottom: 70px;
+            padding-bottom: 45px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section-number {
+            color: var(--secondary);
+            font-size: 13px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: var(--accent);
+            font-family: Georgia, serif;
+            font-size: clamp(26px, 5vw, 42px);
+            font-weight: 500;
+            line-height: 1.3;
+            margin-bottom: 25px;
+        }
+
+        h3 {
+            color: var(--accent);
+            font-size: 21px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .legal-content p,
+        .legal-content li {
+            color: var(--muted);
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        .legal-content p {
+            margin-bottom: 15px;
+        }
+
+        .legal-content ul {
+            padding-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            background: var(--surface);
+            border-left: 3px solid var(--accent);
+            padding: 25px;
+            margin: 25px 0;
+        }
+
+        .button {
+            display: inline-block;
+            background: linear-gradient(
+                    110deg, var(--accent), var(--copper)
+            );
+            color: var(--bg);
+            padding: 16px 27px;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 1px solid var(--accent);
+            transition: .25s;
+        }
+
+        .button:hover {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        footer {
+            background: var(--surface);
+            padding: 30px 0;
+            border-top: 1px solid var(--line);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        footer p,
+        footer a {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        footer a {
+            display: inline-block;
+            padding: 10px 0;
+        }
+
+        @media (max-width: 680px) {
+
+            .logo {
+                font-size: 23px;
+                letter-spacing: 3px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                padding: 15px 0;
+            }
+
+            .legal-hero {
+                padding: 65px 0;
+            }
+
+            .legal-content {
+                padding: 45px 0;
+            }
+
+            .legal-links {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">
+    Zum Hauptinhalt springen
+</a>
+<header class="site-header">
+    <nav class="container" aria-label="Hauptnavigation">
+        <a href="index.html" class="logo">
+            VIMOLLA
+        </a>
+        <a href="index.html" class="nav-link" lang="en">
+            Back to home
+        </a>
+    </nav>
+</header>
+<main id="main-content" tabindex="-1">
+    <section class="legal-hero">
+        <div class="container">
+            <p class="eyebrow" lang="en">
+                VIMOLLA GAMES / INFORMATION
+            </p>
+            <h1 lang="en">Legal Information</h1>
+            <p class="hero-description" lang="en">
+                Transparency, responsibility and accessibility.
+            </p>
+        </div>
+    </section>
+    <div class="legal-navigation">
+        <nav class="container legal-links"
+             aria-label="Rechtliche Informationen">
+            <a href="#impressum">Impressum</a>
+            <a href="#copyright">Medienlizenzen</a>
+            <a href="#accessibility">Barrierefreiheit</a>
+        </nav>
+    </div>
+    <article class="container legal-content">
+        <section id="impressum">
+            <div class="section-number" lang="en">
+                01 / LEGAL NOTICE
+            </div>
+            <h2>Impressum</h2>
+            <p>
+                Angaben gemäß den Informationspflichten des österreichischen Mediengesetzes,
+                insbesondere §§24 und 25 MedienG, sowie §5 E-Commerce-Gesetz(ECG).
+            </p>
+            <div class="info-box">
+                <h3>VIMOLLA Games GmbH</h3>
+                <p>
+                    Unabhängiges Game Studio<br>
+                    Wien, Österreich<br>
+                    Gründungsjahr: 2026<br>
+                    Mitarbeiteranzahl: 12
+                </p>
+                <p>
+                    E-Mail: contact@vimolla.example
+                </p>
+            </div>
+            <h3>Unternehmensgegenstand</h3>
+            <p>
+                Entwicklung, Veröffentlichung und
+                digitaler Vertrieb von Videospielen,
+                insbesondere storybasierten
+                Fantasy-Rollenspielen.
+            </p>
+            <h3>Unternehmensinformationen</h3>
+            <ul>
+                <li>Rechtsform: GmbH</li>
+                <li>Unternehmenssitz: Wien, Österreich</li>
+                <li>Geschäftsanschrift: Karlsplatz 13</li>
+                <li>Firmenbuchnummer: FN 000000 x</li>
+                <li>Firmenbuchgericht: Handelsgericht Wien</li>
+            </ul>
+            <h3>Medieninhaber und Herausgeber</h3>
+            <p>
+                Name: Stella Thompson
+                E-Mail: e12224612@student.tuwien.ac.at
+            </p>
+            <h3>Rechtliche Grundlagen</h3>
+            <p>
+                Österreichische Rechtsvorschriften sind über das Rechtsinformationssystem des
+                Bundes abrufbar:
+            </p>
+            <p>
+                <a href="https://www.ris.bka.gv.at/">
+                    Rechtsinformationssystem des Bundes (RIS)
+                </a>
+            </p>
+            <p>
+                <a href="index.html#contact">
+                    Zum Kontaktbereich
+                </a>
+            </p>
+        </section>
+        <section id="copyright">
+            <div class="section-number" lang="en">
+                02 / MEDIA CREDITS
+            </div>
+            <h2>Urheberrecht und Medienlizenzen</h2>
+            <p>
+                Auf der Website von VIMOLLA Games werden unterschiedliche Medienarten verwendet.
+                Nachfolgend werden deren Herkunft und Nutzungsgrundlagen dokumentiert.
+            </p>
+            <h3>KI-generierte Bildmaterialien</h3>
+            <p>
+                Die verwendeten Fantasy-Landschaften und Spielvisualisierungen wurden
+                mithilfe von ChatGPT (OpenAI) erstellt.
+            </p>
+            <ul>
+                <li>
+                    lake_with_player.png –
+                    Magischer Waldsee mit Spielfigur
+                </li>
+                <li>
+                    firefairies2.png –
+                    Vergessene Tunnel und Feuerfeen
+                </li>
+                <li>
+                    dragons.png –
+                    Fantasy-Drachenwelt
+                </li>
+                <li>
+                    view.png -
+                    Overview einer Fantasywelt
+                </li>
+            </ul>
+            <p>
+                Nutzungsgrundlage: OpenAI-Nutzungsbedingungen.
+                Im Verhältnis zu OpenAI stehen dem Nutzer die Rechte am generierten Output
+                im gesetzlich zulässigen Umfang zu.
+            </p>
+            <p>
+                Rechte Dritter und die gesetzlichen Voraussetzungen des Urheberrechtsschutzes
+                bleiben unberührt.
+            </p>
+            <p>
+                <a href="https://openai.com/policies/eu-terms-of-use/">
+                    OpenAI-Nutzungsbedingungen
+                </a>
+            </p>
+            <h3>Schriftarten</h3>
+            <p>
+                Die folgenden Schriftarten werden unter der SIL Open Font License 1.1
+                verwendet:
+            </p>
+            <ul>
+                <li>
+                    DM Sans –
+                    <a href="https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt">
+                        Lizenzinformationen
+                    </a>
+                </li>
+                <li>
+                    Playfair Display –
+                    <a href="https://github.com/google/fonts/blob/main/ofl/playfairdisplay/OFL.txt">
+                        Lizenzinformationen
+                    </a>
+                </li>
+                <li>
+                    Cinzel Decorative –
+                    <a href="https://github.com/google/fonts/blob/main/ofl/cinzeldecorative/OFL.txt">
+                        Lizenzinformationen
+                    </a>
+                </li>
+            </ul>
+            <h3>Grafiken und Marken</h3>
+            <p>
+                Die Markenentwürfe wurden für das Unternehmen VIMOLLA Games mit KI-Unterstützung entwickelt.
+            </p>
+            <ul>
+                <li>
+                    Wortmarke: VIMOLLA
+                </li>
+                <li>
+                    Bildmarke: The Eternal Flame, als SVG-Vektorgrafik umgesetzt
+                </li>
+                <li>
+                    Farbmarke: Dragon Kingdom, Bordeaux (#38252D) und Gold
+                    (#F1CF92) im Verhältnis 2:1
+                </li>
+            </ul>
+            <h3>Texte</h3>
+            <p>
+                Die Unternehmensbeschreibungen, Spielkonzepte und Website-Texte wurden
+                eigenständig beziehungsweise mit KI-Unterstützung erstellt.
+            </p>
+            <h3>Verwertungsrechte</h3>
+            <p>
+                Die Nutzung der Medien erfolgt auf Grundlage der jeweiligen Lizenz- und Nutzungsbedingungen. Rechte
+                Dritter bleiben unberührt.
+            </p>
+            <p>
+                Die Rechte an geschützten Inhalten verbleiben bei den jeweiligen
+                Rechteinhabern. Gesetzlich erlaubte Nutzungen werden nicht eingeschränkt.
+            </p>
+        </section>
+        <section id="accessibility">
+            <div class="section-number" lang="en">
+                03 / ACCESSIBILITY
+            </div>
+            <h2>Barrierefreiheitserklärung</h2>
+            <p>
+                VIMOLLA Games ist bestrebt, seine Website für alle Menschen
+                möglichst zugänglich und barrierefrei zu gestalten.
+            </p>
+            <h3>Angestrebter Standard</h3>
+            <p>
+                Die Website orientiert sich an den Web Content Accessibility Guidelines
+                (WCAG 2.2) auf der Konformitätsstufe AA.
+            </p>
+            <p>
+                <a href="https://www.w3.org/TR/WCAG22/">
+                    WCAG 2.2 – Offizieller Standard
+                </a>
+            </p>
+            <h3>Stand der Vereinbarkeit</h3>
+            <p>
+                Die Website wurde unter Berücksichtigung verschiedener Anforderungen zur
+                Barrierefreiheit entwickelt.
+            </p>
+            <p>
+                Eine vollständige Überprüfung sämtlicher WCAG-2.2-AA-Erfolgskriterien steht noch
+                aus. Eine vollständige Konformität kann daher derzeit nicht bestätigt werden.
+            </p>
+            <h3>Maßnahmen zur Barrierefreiheit</h3>
+            <ul>
+                <li>Tastaturbedienbare Navigation</li>
+                <li>Sichtbare Fokusmarkierungen</li>
+                <li>Skip-Link zum Hauptinhalt</li>
+                <li>Alternativtexte für relevante Bilder</li>
+                <li>Semantische HTML-Struktur</li>
+                <li>Beschriftete Formularfelder</li>
+                <li>Responsives Webdesign</li>
+                <li>Kontrastreiche Farbgestaltung</li>
+                <li>Unterstützung reduzierter Animationen</li>
+                <li>Sprachkennzeichnung im HTML-Code</li>
+            </ul>
+            <h3>Überprüfung der Barrierefreiheit</h3>
+            <p>
+                Für die abschließende Überprüfung sind automatisierte und manuelle
+                Tests vorgesehen.
+            </p>
+            <ul>
+                <li>WAVE Accessibility Evaluation Tool</li>
+                <li>Überprüfung der Tastaturbedienung</li>
+                <li>Überprüfung der Farbkontraste</li>
+                <li>Überprüfung bei vergrößerter Darstellung</li>
+                <li>Überprüfung auf mobilen Endgeräten</li>
+            </ul>
+            <h3>Bekannte Einschränkungen</h3>
+            <p>
+                Die abschließende Prüfung ist noch nicht abgeschlossen. Weitere Barrieren
+                können daher derzeit nicht ausgeschlossen werden.
+            </p>
+            <h3>Feedback und Kontakt</h3>
+            <p>
+                Sollten Ihnen Barrieren bei der Nutzung unserer Website auffallen, können Sie
+                diese an folgende Kontaktadresse melden:
+            </p>
+            <p>
+                contact@vimolla.example
+            </p>
+            <p>
+                <a href="index.html#contact">
+                    Zum Kontaktbereich
+                </a>
+            </p>
+            <h3>Erstellung dieser Erklärung</h3>
+            <p>
+                Erstellt im Dezember 2026.
+                Die Erklärung wird nach Abschluss der Barrierefreiheitsprüfung aktualisiert.
+            </p>
+        </section>
+        <a href="index.html" class="button" lang="en">
+            ← Back to home
+        </a>
+    </article>
+</main>
+<footer>
+    <div class="container footer-content">
+        <p lang="en">© 2026 VIMOLLA GAMES</p>
+        <a href="privacy.html" lang="en">Privacy Policy</a>
+        <a href="license.html" lang="en">License</a>
+        <a href="index.html#contact" lang="en">Contact</a>
+        <a href="#top" lang="en">Back to top ↑</a>
+    </div>
+</footer>
+</body>
+</html>
